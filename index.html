@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10141d">
+  <meta name="description" content="برا السالفة — لعبة ذكاء وأسئلة وخداع للأصدقاء.">
+  <title>برا السالفة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="brandHome" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark">؟</span><span>برا السالفة</span>
+    </a>
+    <button class="icon-btn" id="restartTop" title="إعادة اللعبة من البداية" aria-label="إعادة اللعبة">↻</button>
+  </header>
+
+  <main class="app-shell">
+    <div id="progress" class="progress hidden" aria-label="مراحل اللعبة">
+      <span data-step="setup">اللاعبون</span><i></i><span data-step="category">الفئة</span><i></i><span data-step="roles">الأدوار</span><i></i><span data-step="questions">الأسئلة</span><i></i><span data-step="voting">التصويت</span><i></i><span data-step="result">النتيجة</span>
+    </div>
+    <section id="screen" aria-live="polite"></section>
+    <footer class="footer-note">لعبة جماعية • مرّروا الهاتف بينكم واستمتعوا</footer>
+  </main>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-icon">؟</div><h2 id="modalTitle">تأكيد</h2><p id="modalText"></p>
+      <div class="modal-actions"><button class="btn btn-quiet" id="modalCancel">إلغاء</button><button class="btn btn-primary" id="modalConfirm">تأكيد</button></div>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
